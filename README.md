@@ -30,7 +30,7 @@ Each model gets the job it is good at: an LLM distils, local embeddings match a 
 
 I sent the same code review to 13+ LLM families. "Agreement" moved from **0% to 60%** on a published benchmark's data by changing only the rule that matches findings. My own headline result fell with it, so I retracted it and published why.
 
-`TypeScript` `Bun` `Python` · [code](https://github.com/juanjorgegarcia/konsensu) · [DOI](https://doi.org/10.5281/zenodo.24618275)
+`TypeScript` `Bun` `Python` · [code](https://github.com/juanjorgegarcia/konsensu) · [DOI](https://doi.org/10.5281/zenodo.24618274)
 
 ## jjpoe
 
