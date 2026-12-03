@@ -16,7 +16,7 @@ Away from the keyboard, I run and train calisthenics. I love getting lost in oth
 
 <img src="assets/kataware-river.png" width="100%" alt="Kataware's River view with fictional data: subjects as coloured bands over two years, each swell labelled with a line the person wrote">
 
-It reads your conversations with AI and your handwritten journal, and keeps **which lines you worked out yourself**, each traced to your exact words. It notices when you changed your mind, and the questions you keep asking.
+It reads your conversations with AI and your journal entries, and keeps **which lines you worked out yourself**, each traced to your exact words. It notices when you changed your mind, and the questions you keep asking.
 
 Each model gets the job it is good at: an LLM distils, local embeddings match a Portuguese line to its English neighbour, and [Jev](https://typesafe.ai) answers narrow yes/no questions with a probability, so the code knows when it can't tell. I didn't stop there: a small entailment model running on-device answered the same kind of question **in 9 ms instead of 355**, and did as well or better on my first, synthetic test. On real lines the two disagree often enough that a blind test comes next.
 
