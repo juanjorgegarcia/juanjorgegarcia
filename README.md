@@ -20,7 +20,20 @@ It reads your conversations with AI and your journal entries, and keeps **which 
 
 Each model gets the job it is good at: an LLM distils, local embeddings match a Portuguese line to its English neighbour, and [Jev](https://typesafe.ai) answers narrow yes/no questions with a probability, so the code knows when it can't tell. I didn't stop there: a small entailment model running on-device answered the same kind of question **in 9 ms instead of 355**, and did as well or better on my first, synthetic test. On real lines the two disagree often enough that a blind test comes next.
 
-`TypeScript` `Bun` `React` · *private, pre-alpha · 1,700+ tests · screens use a fictional person*
+<details>
+<summary>More screenshots</summary>
+
+<img src="assets/kataware-changes-of-mind.jpg" width="100%" alt="Kataware Changes of mind, fictional data: two lines by the same person, then and now, and a question asking what changed between them">
+
+<img src="assets/kataware-subjects.png" width="100%" alt="Kataware Subjects, fictional data: each subject with the person's latest line on it, and the earlier line it turned from">
+
+<img src="assets/kataware-map.png" width="100%" alt="Kataware Map on my own notes, August 2023 to December 2026: dozens of subjects as nodes sized by how much I wrote, grouped by facet, with lines between related subjects">
+
+*The map above is from my own notes; the other screens use a fictional person.*
+
+</details>
+
+`TypeScript` `Bun` `React` · *private, pre-alpha · 1,700+ tests · screens use a fictional person, except the map*
 
 ## konsensu
 
@@ -39,6 +52,13 @@ I sent the same code review to 13+ LLM families. "Agreement" moved from **0% to 
 A desktop companion for Path of Exile 1 and 2. It runs Path of Building headless (LuaJIT) to compute what each candidate item really changes in damage and survivability, separates the build sheet's optimistic numbers from the honest ones, checks what a swap breaks (resistances, life, spirit), and ranks upgrades by gain per live trade price. Around that: stash wealth tracking and market data from poe.ninja and the trade site.
 
 <img src="assets/jjpoe-diagnose.png" width="100%" alt="jjpoe Diagnose panel: the build sheet says 465,257 DPS, the honest number is 414,221; each config flag is marked enabled, assumed, capped or phantom with its DPS and EHP effect">
+
+<details>
+<summary>More screenshots</summary>
+
+<img src="assets/jjpoe-upgrades.png" width="100%" alt="jjpoe upgrade ranking, demo candidates for a ring slot: each item's price and its real change in DPS, EHP, max hit and movement speed, ranked by gain per divine">
+
+</details>
 
 `Python` `FastAPI` `React` `Electron` `LuaJIT` · *private, in development*
 
