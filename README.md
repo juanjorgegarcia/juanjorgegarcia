@@ -23,7 +23,7 @@ Each model gets the job it is good at: an LLM distils, local embeddings match a 
 <details>
 <summary>More screenshots</summary>
 
-<img src="assets/kataware-changes-of-mind.jpg" width="100%" alt="Kataware Changes of mind, fictional data: two lines by the same person, then and now, and a question asking what changed between them">
+<img src="assets/kataware-changes-of-mind.png" width="100%" alt="Kataware Changes of mind, fictional data: two lines by the same person, then and now, and a question asking what changed between them">
 
 <img src="assets/kataware-subjects.png" width="100%" alt="Kataware Subjects, fictional data: each subject with the person's latest line on it, and the earlier line it turned from">
 
