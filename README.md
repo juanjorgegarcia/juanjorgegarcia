@@ -36,9 +36,11 @@ I sent the same code review to 13+ LLM families. "Agreement" moved from **0% to 
 
 *Is this item better, or does it only look better?*
 
-A Path of Exile companion that equips the item in headless Path of Building, reads the real change, checks what it breaks, and ranks it by price.
+A desktop companion for Path of Exile 1 and 2. It runs Path of Building headless (LuaJIT) to compute what each candidate item really changes in damage and survivability, separates the build sheet's optimistic numbers from the honest ones, checks what a swap breaks (resistances, life, spirit), and ranks upgrades by gain per live trade price. Around that: stash wealth tracking and market data from poe.ninja and the trade site.
 
-`Python` `FastAPI` `React` `Electron` `Lua` · *private, in development*
+<img src="assets/jjpoe-diagnose.png" width="100%" alt="jjpoe Diagnose panel: the build sheet says 465,257 DPS, the honest number is 414,221; each config flag is marked enabled, assumed, capped or phantom with its DPS and EHP effect">
+
+`Python` `FastAPI` `React` `Electron` `LuaJIT` · *private, in development*
 
 ## kuroboto
 
